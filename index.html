@@ -1,63 +1,340 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Maple Street Bakery · Reviews</title>
+
+  <title>The Little Maple Bakehouse</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
+
 <body>
 
-  <header class="hero">
-    <p class="kicker">Since 1987</p>
-    <h1>Maple Street Bakery</h1>
-    <p>Fresh bread, warm cookies, and a corner table with your name on it.</p>
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <a href="#home" class="logo">little maple<span>.</span></a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">Our story</a>
+      <a href="#menu">The menu</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+
+    <a href="#visit" class="nav-cta">Come visit <span>↗</span></a>
   </header>
 
-  <main class="layout">
+  <main>
 
-    <!-- The form: what we SEND with POST -->
-    <section class="panel" aria-labelledby="form-title">
-      <h2 id="form-title">Leave a review</h2>
+    <!-- HERO -->
+    <section class="hero" id="home">
 
-      <form id="review-form" novalidate>
-        <label for="name">Your name</label>
-        <input type="text" id="name" maxlength="40" autocomplete="given-name">
+      <div class="hero-content">
 
-        <label for="rating">Rating</label>
-        <select id="rating">
-          <option value="">Choose…</option>
-          <option value="5">★★★★★  5, Loved it</option>
-          <option value="4">★★★★  4, Really good</option>
-          <option value="3">★★★  3, It was OK</option>
-          <option value="2">★★  2, Not great</option>
-          <option value="1">★  1, Didn't like it</option>
-        </select>
+        <div class="hero-title">
+          <h1>
+            Made with
+            <em>butter.</em> Made
+            with love.
+          </h1>
+        </div>
+      </div>
 
-        <label for="comment">Your review</label>
-        <textarea id="comment" rows="4" maxlength="300"></textarea>
-
-        <button type="submit" id="submit-button">Post review</button>
-      </form>
-
-      <p id="message" class="message" role="status"></p>
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1800&q=85"
+          alt="Freshly baked artisan bread"
+        >
+        <span class="image-note">FRESH FROM THE OVEN — EVERY DAY</span>
+      </div>
     </section>
 
-    <!-- The list: what we ASK for with GET -->
-    <section class="panel" aria-labelledby="reviews-title">
-      <h2 id="reviews-title">What people are saying</h2>
-      <p id="summary" class="summary"></p>
-      <div id="reviews" class="reviews"></div>
+
+    <!-- INTRODUCTION -->
+    <section class="intro">
+      <p class="eyebrow">THE LITTLE MAPLE DIFFERENCE</p>
+
+      <h2>
+        Good things take time.<br>
+        <em>Especially the dough.</em>
+      </h2>
+
+      <p class="intro-description">
+        A neighborhood bakehouse celebrating simple ingredients,
+        thoughtful baking, and the little moments that make a day.
+      </p>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about section-padding" id="about">
+      <div class="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1100&q=85"
+          alt="Fresh pastries arranged on a bakery counter"
+        >
+        <span class="photo-caption">A LITTLE LOVE IN EVERY LAYER.</span>
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow">01 / OUR STORY</p>
+
+        <h2>Not just a bakery.<br>A <em>feeling.</em></h2>
+
+        <p>
+          The Little Maple Bakehouse is built around a simple idea:
+          make everyday moments a little sweeter.
+        </p>
+
+        <p>
+          From flaky pastries to freshly baked bread, every detail
+          is about bringing people together over something delicious.
+        </p>
+
+        <a href="#visit" class="text-link">Find your way here ↗</a>
+      </div>
+    </section>
+
+
+    <!-- MENU -->
+    <section class="menu-section section-padding" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">02 / A TASTE OF MAPLE</p>
+          <h2>The good <em>stuff.</em></h2>
+        </div>
+
+        <p class="section-side-note">
+          A few favorites from our little kitchen.
+        </p>
+      </div>
+
+      <div class="menu-grid">
+
+        <article class="menu-card">
+          <div class="menu-photo">
+            <img
+              src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85"
+              alt="Golden butter croissants"
+            >
+            <span class="menu-number">01</span>
+          </div>
+
+          <div class="menu-info">
+            <h3>Butter Croissant</h3>
+            <span>$4.00</span>
+          </div>
+          <p>Golden, flaky, and full of buttery layers.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-photo">
+            <img
+              src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=900&q=85"
+              alt="Fresh cinnamon rolls"
+            >
+            <span class="menu-number">02</span>
+          </div>
+
+          <div class="menu-info">
+            <h3>Cinnamon Roll</h3>
+            <span>$5.50</span>
+          </div>
+          <p>Soft, sweet, and finished with a little icing.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-photo">
+            <img
+              src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85"
+              alt="Artisan sourdough bread"
+            >
+            <span class="menu-number">03</span>
+          </div>
+
+          <div class="menu-info">
+            <h3>Artisan Sourdough</h3>
+            <span>$8.00</span>
+          </div>
+          <p>A crisp crust with a soft, airy center.</p>
+        </article>
+
+      </div>
+
+      <p class="menu-footnote">A SMALL SELECTION OF OUR FAVORITES</p>
+    </section>
+
+
+    <!-- EDITORIAL IMAGE -->
+    <section class="image-break">
+      <img
+        src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=2000&q=85"
+        alt="Beautifully arranged bakery pastries"
+      >
+
+      <div class="image-break-text">
+        <p>THE ART OF THE EVERYDAY</p>
+        <h2>Take the<br><em>long way</em><br>to breakfast.</h2>
+      </div>
+    </section>
+
+
+    <!-- VISIT -->
+    <section class="visit-section section-padding" id="visit">
+      <div class="visit-heading">
+        <p class="eyebrow">03 / COME ON IN</p>
+        <h2>We'll save you<br><em>something sweet.</em></h2>
+      </div>
+
+      <div class="visit-details">
+        <div>
+          <span class="detail-label">HOURS</span>
+          <p>Monday – Friday · 7 AM – 5 PM</p>
+          <p>Saturday · 8 AM – 4 PM</p>
+          <p>Sunday · 8 AM – 2 PM</p>
+        </div>
+
+        <div>
+          <span class="detail-label">LOCATION</span>
+          <p>Your neighborhood bakehouse.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="faq-section section-padding">
+      <div class="faq-heading">
+        <p class="eyebrow">A FEW LITTLE DETAILS</p>
+        <h2>Good to <em>know.</em></h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Do you bake fresh every day?<span>+</span></summary>
+          <p>Freshly baked favorites are at the heart of our bakehouse.</p>
+        </details>
+
+        <details>
+          <summary>Can I leave a review?<span>+</span></summary>
+          <p>Of course! Share your experience in the review section below.</p>
+        </details>
+
+        <details>
+          <summary>What should I try first?<span>+</span></summary>
+          <p>Start with a classic croissant or one of our cinnamon rolls.</p>
+        </details>
+      </div>
+    </section>
+
+
+    <!-- CUSTOMER REVIEWS -->
+    <section class="reviews-section section-padding" id="reviews">
+
+      <div class="reviews-heading">
+        <p class="eyebrow">04 / KIND WORDS</p>
+        <h2>Love is best<br><em>when shared.</em></h2>
+        <p id="summary" class="review-summary"></p>
+      </div>
+
+      <div class="reviews-layout">
+
+        <!-- REVIEW INPUT BOX -->
+        <div class="review-form-area">
+          <div class="form-heading">
+            <span class="form-icon">✳</span>
+            <div>
+              <h3>Leave a little love.</h3>
+              <p>Tell us about your experience.</p>
+            </div>
+          </div>
+
+          <form id="review-form">
+
+            <div class="form-group">
+              <label for="name">YOUR NAME</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="rating">YOUR RATING</label>
+              <select id="rating" name="rating" required>
+                <option value="">Select your rating</option>
+                <option value="5">★★★★★ — Loved it</option>
+                <option value="4">★★★★ — Really good</option>
+                <option value="3">★★★ — Good</option>
+                <option value="2">★★ — Could be better</option>
+                <option value="1">★ — Not for me</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="comment">YOUR REVIEW</label>
+              <textarea
+                id="comment"
+                name="comment"
+                rows="5"
+                placeholder="Write something about your visit..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" id="submit-button">
+              Submit your review <span>↗</span>
+            </button>
+
+            <p id="message" class="message" aria-live="polite"></p>
+
+          </form>
+        </div>
+
+
+        <!-- REVIEWS DISPLAY -->
+        <div class="reviews-display">
+          <div class="reviews-display-top">
+            <span>NOTES FROM OUR CUSTOMERS</span>
+            <span>✳</span>
+          </div>
+
+          <div id="reviews">
+            Loading reviews...
+          </div>
+        </div>
+
+      </div>
     </section>
 
   </main>
 
-  <footer>
-    <p>Maple Street Bakery · Web Design 3 · Made by Madison Beard</p>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a href="#home" class="footer-logo">little maple<span>.</span></a>
+      <p>Made for the love of good things.</p>
+      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 THE LITTLE MAPLE BAKEHOUSE</span>
+      <span>MADE BY MADISON BEARD</span>
+      <span>CLASS PROJECT · NOT AFFILIATED</span>
+    </div>
   </footer>
+
+  <script src="script.js"></script>
 
 </body>
 </html>

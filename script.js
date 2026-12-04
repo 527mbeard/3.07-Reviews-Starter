@@ -3,7 +3,7 @@
 // We build this together. Type each step as we go.
 // =============================================================
 
-const API = "https://script.google.com/macros/s/AKfycbxzcYc8-DUx68u_T8ZfsmCnWpxHuY10h0hfEPuQAdOSUg6SCLpq9xuyXZ2kG364fX-H/exec";
+const API = "https://script.google.com/macros/s/AKfycbzNC7mU96ADkUEbeGlF5AZ_aZmaoJAUJaFO2d1DnOqmb1TL83HuyRGOQIVkL04oM-nD/exec";
 
 const form = document.getElementById("review-form");
 const submitButton = document.getElementById("submit-button");
