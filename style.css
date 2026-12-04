@@ -1,0 +1,100 @@
+/* 3.06 Reviews: Maple Street Bakery */
+:root {
+  --brown: #4a2f22;
+  --maple: #c0632b;
+  --cream: #fbf6ee;
+  --line: #eadfce;
+  --ink: #2b2420;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "DM Sans", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.5;
+}
+
+.hero {
+  background: var(--brown);
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem 2.5rem;
+}
+.hero h1 { margin: .25rem 0; font-size: clamp(2rem, 5vw, 3rem); }
+.hero p { margin: 0; opacity: .9; }
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: .15em;
+  font-size: .8rem;
+  color: #f3c9a8;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+@media (min-width: 800px) {
+  .layout { grid-template-columns: 340px 1fr; align-items: start; }
+}
+
+.panel {
+  background: white;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(74, 47, 34, .08);
+}
+.panel h2 { margin-top: 0; color: var(--brown); }
+
+#review-form { display: grid; gap: .35rem; }
+#review-form label { font-weight: 600; margin-top: .5rem; }
+input, select, textarea {
+  font: inherit;
+  padding: .6rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fffdf9;
+}
+input:focus, select:focus, textarea:focus {
+  outline: 3px solid #f3c9a8;
+  border-color: var(--maple);
+}
+
+#submit-button {
+  margin-top: 1rem;
+  background: var(--maple);
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: .75rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+#submit-button:disabled { background: #a89a8f; cursor: wait; }
+
+.message { font-weight: 600; min-height: 1.5em; }
+.message.success { color: #2f6b3a; }
+.message.error { color: #b3261e; }
+
+.summary { margin-top: -.5rem; color: #6b5a4e; }
+
+.reviews { display: grid; gap: 1rem; }
+.review {
+  border-left: 4px solid var(--maple);
+  background: #fffaf3;
+  border-radius: 0 10px 10px 0;
+  padding: .9rem 1.1rem;
+}
+.review h3 { margin: 0; font-size: 1.05rem; }
+.stars { color: var(--maple); letter-spacing: .1em; }
+.review p { margin: .35rem 0 0; }
+.date { font-size: .85rem; color: #8a7a6e; }
+
+footer { text-align: center; padding: 2rem 1rem; color: #8a7a6e; }
