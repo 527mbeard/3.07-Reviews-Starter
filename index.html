@@ -1,340 +1,385 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>The Little Maple Bakehouse</title>
+  <title>Maman · A Little Taste of France</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+    rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
 
   <!-- NAVIGATION -->
-  <header class="site-header">
-    <a href="#home" class="logo">little maple<span>.</span></a>
+  <nav class="navbar">
+    <a href="#home" class="logo">
+      <img src="mamanlogo.avif" alt="Maman">
+    </a>
 
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#about">Our story</a>
-      <a href="#menu">The menu</a>
-      <a href="#reviews">Reviews</a>
-    </nav>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">Our Story</a>
+      <a href="#hours">Visit Us</a>
+      <a href="#menu">Menu</a>
+      <a href="#customer-reviews">Reviews</a>
+    </div>
 
-    <a href="#visit" class="nav-cta">Come visit <span>↗</span></a>
+    <a href="#menu" class="nav-button">Explore the Menu ↗</a>
+
+    <button class="mobile-menu" aria-label="Scroll to menu"
+      onclick="document.querySelector('#menu').scrollIntoView({behavior:'smooth'})">
+      ☰
+    </button>
+  </nav>
+
+
+  <!-- HERO -->
+  <header class="hero" id="home">
+
+    <div class="hero-content">
+
+      <p class="eyebrow">A LITTLE TASTE OF FRANCE</p>
+
+      <h1>
+        Made with love.<br>
+        <em>Served with joy.</em>
+      </h1>
+
+      <p class="hero-description">
+        Welcome to Maman, your neighborhood café inspired by
+        the warmth of a French kitchen. From freshly baked
+        pastries to your favorite cup of coffee, there's
+        always something special waiting for you.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#about" class="primary-button">Our Story ↓</a>
+      </div>
+
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-collage">
+        <div class="hero-photo hero-photo-main">
+          <img
+            src="https://images.prismic.io/maman-bakery/0fc4bb1c-06df-4e45-8a99-4d910b0d9565_soho+ext+%28isabelle.n.photography%29.jpg?auto=format,compress&w=1400"
+            alt="Maman's Soho café exterior">
+        </div>
+        <div class="hero-photo hero-photo-left">
+          <img
+            src="https://images.prismic.io/maman-bakery/7c1ccbaa-9114-47a5-aa7e-78ee100eb279_maman+king+dining+space.jpg?auto=compress,format&w=900"
+            alt="The dining room inside Maman King">
+        </div>
+        <div class="hero-photo hero-photo-top">
+          <img
+            src="https://images.prismic.io/maman-bakery/e1403f20-ef0c-405e-9863-f2a297b5600c_event+pic+website.jpg?auto=compress,format&w=900"
+            alt="Guests gathered at a Maman event">
+        </div>
+        <div class="hero-stamp" aria-hidden="true">
+          <span>made with</span>
+          <span>♡</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-bottom">
+      <span>GOOD FOOD. GOOD MOOD.</span>
+      <a href="#about">SCROLL TO EXPLORE ↓</a>
+      <span>EST. WITH LOVE</span>
+    </div>
+
   </header>
 
-  <main>
 
-    <!-- HERO -->
-    <section class="hero" id="home">
+  <!-- ABOUT -->
+  <section class="about section-padding" id="about">
 
-      <div class="hero-content">
+    <div class="section-heading">
+      <p class="eyebrow">BONJOUR, FRIEND</p>
+      <h2>A café that feels<br><em>a little like home.</em></h2>
+    </div>
 
-        <div class="hero-title">
-          <h1>
-            Made with
-            <em>butter.</em> Made
-            with love.
-          </h1>
-        </div>
+    <div class="about-grid">
+
+      <div class="about-image-wrap">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85"
+          alt="Warm and welcoming café interior">
+
+        <div class="image-caption">A place to slow down. ♡</div>
       </div>
 
-      <div class="hero-image">
-        <img
-          src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1800&q=85"
-          alt="Freshly baked artisan bread"
-        >
-        <span class="image-note">FRESH FROM THE OVEN — EVERY DAY</span>
-      </div>
-    </section>
+      <div class="about-text">
 
+        <span class="decorative-flower">✿</span>
 
-    <!-- INTRODUCTION -->
-    <section class="intro">
-      <p class="eyebrow">THE LITTLE MAPLE DIFFERENCE</p>
-
-      <h2>
-        Good things take time.<br>
-        <em>Especially the dough.</em>
-      </h2>
-
-      <p class="intro-description">
-        A neighborhood bakehouse celebrating simple ingredients,
-        thoughtful baking, and the little moments that make a day.
-      </p>
-    </section>
-
-
-    <!-- ABOUT -->
-    <section class="about section-padding" id="about">
-      <div class="about-image">
-        <img
-          src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1100&q=85"
-          alt="Fresh pastries arranged on a bakery counter"
-        >
-        <span class="photo-caption">A LITTLE LOVE IN EVERY LAYER.</span>
-      </div>
-
-      <div class="about-copy">
-        <p class="eyebrow">01 / OUR STORY</p>
-
-        <h2>Not just a bakery.<br>A <em>feeling.</em></h2>
+        <h3>Inspired by the French art of gathering.</h3>
 
         <p>
-          The Little Maple Bakehouse is built around a simple idea:
-          make everyday moments a little sweeter.
+          At Maman, we believe the best moments are often the
+          simplest ones. A morning coffee, a freshly baked
+          pastry, or an afternoon spent catching up with friends.
         </p>
 
         <p>
-          From flaky pastries to freshly baked bread, every detail
-          is about bringing people together over something delicious.
+          Inspired by the comfort of home and the charm of
+          French cafés, we bring together delicious food,
+          thoughtful details, and a welcoming atmosphere.
         </p>
 
-        <a href="#visit" class="text-link">Find your way here ↗</a>
-      </div>
-    </section>
-
-
-    <!-- MENU -->
-    <section class="menu-section section-padding" id="menu">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">02 / A TASTE OF MAPLE</p>
-          <h2>The good <em>stuff.</em></h2>
-        </div>
-
-        <p class="section-side-note">
-          A few favorites from our little kitchen.
+        <p>
+          Whether you're stopping by for a quick coffee or
+          settling in for a little while, there's always
+          room for you at our table.
         </p>
-      </div>
 
-      <div class="menu-grid">
-
-        <article class="menu-card">
-          <div class="menu-photo">
-            <img
-              src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85"
-              alt="Golden butter croissants"
-            >
-            <span class="menu-number">01</span>
-          </div>
-
-          <div class="menu-info">
-            <h3>Butter Croissant</h3>
-            <span>$4.00</span>
-          </div>
-          <p>Golden, flaky, and full of buttery layers.</p>
-        </article>
-
-        <article class="menu-card">
-          <div class="menu-photo">
-            <img
-              src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=900&q=85"
-              alt="Fresh cinnamon rolls"
-            >
-            <span class="menu-number">02</span>
-          </div>
-
-          <div class="menu-info">
-            <h3>Cinnamon Roll</h3>
-            <span>$5.50</span>
-          </div>
-          <p>Soft, sweet, and finished with a little icing.</p>
-        </article>
-
-        <article class="menu-card">
-          <div class="menu-photo">
-            <img
-              src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85"
-              alt="Artisan sourdough bread"
-            >
-            <span class="menu-number">03</span>
-          </div>
-
-          <div class="menu-info">
-            <h3>Artisan Sourdough</h3>
-            <span>$8.00</span>
-          </div>
-          <p>A crisp crust with a soft, airy center.</p>
-        </article>
+        <a href="#hours" class="underlined-link">COME SAY BONJOUR ↗</a>
 
       </div>
 
-      <p class="menu-footnote">A SMALL SELECTION OF OUR FAVORITES</p>
-    </section>
+    </div>
+
+  </section>
 
 
-    <!-- EDITORIAL IMAGE -->
-    <section class="image-break">
-      <img
-        src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=2000&q=85"
-        alt="Beautifully arranged bakery pastries"
-      >
+  <!-- HOURS AND LOCATION -->
+  <section class="visit section-padding" id="hours">
 
-      <div class="image-break-text">
-        <p>THE ART OF THE EVERYDAY</p>
-        <h2>Take the<br><em>long way</em><br>to breakfast.</h2>
-      </div>
-    </section>
+    <div class="section-heading centered">
+      <p class="eyebrow">WE'LL SAVE YOU A SEAT</p>
+      <h2>Come on <em>in.</em></h2>
+    </div>
 
+    <div class="visit-grid">
 
-    <!-- VISIT -->
-    <section class="visit-section section-padding" id="visit">
-      <div class="visit-heading">
-        <p class="eyebrow">03 / COME ON IN</p>
-        <h2>We'll save you<br><em>something sweet.</em></h2>
-      </div>
+      <div class="visit-card hours-card">
 
-      <div class="visit-details">
-        <div>
-          <span class="detail-label">HOURS</span>
-          <p>Monday – Friday · 7 AM – 5 PM</p>
-          <p>Saturday · 8 AM – 4 PM</p>
-          <p>Sunday · 8 AM – 2 PM</p>
+        <span class="card-flower">✿</span>
+
+        <p class="eyebrow">WHEN TO VISIT</p>
+        <h3>Our Hours</h3>
+
+        <div class="hours-list">
+          <div><span>Monday – Friday</span><strong>8 AM – 6 PM</strong></div>
+          <div><span>Saturday</span><strong>8 AM – 6 PM</strong></div>
+          <div><span>Sunday</span><strong>9 AM – 5 PM</strong></div>
         </div>
 
-        <div>
-          <span class="detail-label">LOCATION</span>
-          <p>Your neighborhood bakehouse.</p>
-        </div>
-      </div>
-    </section>
+        <p class="small-note">We can't wait to see you!</p>
 
-
-    <!-- FAQ -->
-    <section class="faq-section section-padding">
-      <div class="faq-heading">
-        <p class="eyebrow">A FEW LITTLE DETAILS</p>
-        <h2>Good to <em>know.</em></h2>
       </div>
 
-      <div class="faq-list">
-        <details>
-          <summary>Do you bake fresh every day?<span>+</span></summary>
-          <p>Freshly baked favorites are at the heart of our bakehouse.</p>
-        </details>
+      <div class="visit-card location-card">
 
-        <details>
-          <summary>Can I leave a review?<span>+</span></summary>
-          <p>Of course! Share your experience in the review section below.</p>
-        </details>
+        <div class="location-image"></div>
 
-        <details>
-          <summary>What should I try first?<span>+</span></summary>
-          <p>Start with a classic croissant or one of our cinnamon rolls.</p>
-        </details>
-      </div>
-    </section>
+        <div class="location-details">
+          <p class="eyebrow">FIND YOUR WAY HERE</p>
+          <h3>Our Location</h3>
 
+          <p>
+           43 Hulfish Street, 
+           <br> Princeton, NJ 08542
+          </p>
 
-    <!-- CUSTOMER REVIEWS -->
-    <section class="reviews-section section-padding" id="reviews">
-
-      <div class="reviews-heading">
-        <p class="eyebrow">04 / KIND WORDS</p>
-        <h2>Love is best<br><em>when shared.</em></h2>
-        <p id="summary" class="review-summary"></p>
-      </div>
-
-      <div class="reviews-layout">
-
-        <!-- REVIEW INPUT BOX -->
-        <div class="review-form-area">
-          <div class="form-heading">
-            <span class="form-icon">✳</span>
-            <div>
-              <h3>Leave a little love.</h3>
-              <p>Tell us about your experience.</p>
-            </div>
-          </div>
-
-          <form id="review-form">
-
-            <div class="form-group">
-              <label for="name">YOUR NAME</label>
-              <input
-                type="text"
-                id="name"
-                name="name"
-                placeholder="Enter your name"
-                required
-              >
-            </div>
-
-            <div class="form-group">
-              <label for="rating">YOUR RATING</label>
-              <select id="rating" name="rating" required>
-                <option value="">Select your rating</option>
-                <option value="5">★★★★★ — Loved it</option>
-                <option value="4">★★★★ — Really good</option>
-                <option value="3">★★★ — Good</option>
-                <option value="2">★★ — Could be better</option>
-                <option value="1">★ — Not for me</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="comment">YOUR REVIEW</label>
-              <textarea
-                id="comment"
-                name="comment"
-                rows="5"
-                placeholder="Write something about your visit..."
-                required
-              ></textarea>
-            </div>
-
-            <button type="submit" id="submit-button">
-              Submit your review <span>↗</span>
-            </button>
-
-            <p id="message" class="message" aria-live="polite"></p>
-
-          </form>
-        </div>
-
-
-        <!-- REVIEWS DISPLAY -->
-        <div class="reviews-display">
-          <div class="reviews-display-top">
-            <span>NOTES FROM OUR CUSTOMERS</span>
-            <span>✳</span>
-          </div>
-
-          <div id="reviews">
-            Loading reviews...
-          </div>
+          <a href="https://www.google.com/maps" target="_blank" rel="noopener" class="underlined-link">
+            GET DIRECTIONS ↗
+          </a>
         </div>
 
       </div>
-    </section>
 
-  </main>
+    </div>
+
+  </section>
+
+
+  <!-- MENU -->
+  <section class="menu-section section-padding" id="menu">
+
+    <div class="menu-heading">
+
+      <div>
+        <p class="eyebrow">SOMETHING DELICIOUS AWAITS</p>
+        <h2 class=>Made fresh.<br><em>Made for you.</em></h2>
+      </div>
+
+      <div class="menu-flourish" aria-hidden="true">
+        <span>✿</span>
+        <span>♡</span>
+        <span>✿</span>
+      </div>
+
+    </div>
+
+    <div class="menu-grid">
+
+      <article class="menu-card">
+        <div class="menu-image">
+          <img src="mamancroissant.png"
+            alt="Freshly baked croissants">
+          <span class="menu-number">01</span>
+        </div>
+        <div class="menu-info">
+          <div>
+            <h3>Butter Croissant</h3><span>$4.00</span>
+          </div>
+          <p>Flaky, golden, and perfectly buttery.</p>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-image">
+          <img src="mamanicedlatte.png"
+            alt="Freshly prepared coffee">
+          <span class="menu-number">02</span>
+        </div>
+        <div class="menu-info">
+          <div>
+            <h3>Iced Banana Brulee Latte</h3><span>$6.75</span>
+          </div>
+          <p>Espresso, steamed milk, and vanilla.</p>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-image">
+          <img src="mamancookie.png"
+            alt="Homemade chocolate chip cookies">
+          <span class="menu-number">03</span>
+        </div>
+        <div class="menu-info">
+          <div>
+            <h3>Martha Stewart’s Salted Caramel <br> Chocolate Chip Cookie</h3><span>$5.00</span>
+          </div>
+          <p>Soft, sweet, and filled with caramel.</p>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-image">
+          <img src="mamanlatte.png"
+            alt="Fresh café breakfast">
+          <span class="menu-number">04</span>
+        </div>
+        <div class="menu-info">
+          <div>
+            <h3>White Chocolate Mocha</h3><span>$7.00</span>
+          </div>
+          <p>Homemade with rich white chocolate and espresso.</p>
+        </div>
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- REVIEWS -->
+  <section class="reviews-section section-padding" id="customer-reviews">
+    <div class="section-heading centered">
+      <h2>Notes from <em>our guests.</em></h2>
+    </div>
+
+    <div class="reviews-layout">
+
+      <!-- ORIGINAL REVIEW FORM -->
+      <section class="review-form-panel panel" aria-labelledby="form-title">
+
+        <div class="review-flower">✿</div>
+        
+        <h3 id="form-title">Share your experience.</h3>
+
+        <form id="review-form" novalidate>
+
+          <label for="name">Your name</label>
+          <input type="text" id="name" maxlength="40" autocomplete="given-name" placeholder="What should we call you?">
+
+          <label for="rating">Your rating</label>
+          <select id="rating">
+            <option value="">Choose your rating...</option>
+            <option value="5">★★★★★ 5, Loved it</option>
+            <option value="4">★★★★ 4, Really good</option>
+            <option value="3">★★★ 3, It was OK</option>
+            <option value="2">★★ 2, Not great</option>
+            <option value="1">★ 1, Didn't like it</option>
+          </select>
+
+          <label for="comment">Your review</label>
+          <textarea id="comment" rows="4" maxlength="300"
+            placeholder="Tell us what made your visit special..."></textarea>
+
+          <button type="submit" id="submit-button">
+            Post your review ↗
+          </button>
+
+        </form>
+
+        <p id="message" class="message" role="status"></p>
+
+      </section>
+
+
+      <!-- ORIGINAL LIVE REVIEW DISPLAY -->
+      <section class="review-display-panel panel" aria-labelledby="reviews-title">
+
+        <h3 id="reviews-title">The Maman guestbook.</h3>
+
+        <p id="summary" class="summary"></p>
+
+        <div id="reviews" class="reviews"></div>
+
+      </section>
+
+    </div>
+
+  </section>
 
 
   <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="footer-main">
-      <a href="#home" class="footer-logo">little maple<span>.</span></a>
-      <p>Made for the love of good things.</p>
-      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+  <footer class="footer">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">maman<span>.</span></a>
+        <p>A little taste of France and a whole lot of love.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>EXPLORE</h4>
+        <a href="#about">Our Story</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#reviews">Guestbook</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>COME VISIT</h4>
+        <a href="#hours">Hours & Location</a>
+        <a href="#home">Back to Top ↑</a>
+      </div>
+
+      <div class="footer-flower">✿</div>
+
     </div>
 
     <div class="footer-bottom">
-      <span>© 2026 THE LITTLE MAPLE BAKEHOUSE</span>
-      <span>MADE BY MADISON BEARD</span>
-      <span>CLASS PROJECT · NOT AFFILIATED</span>
+      <span>© MAMAN · MADE WITH LOVE</span>
+      <span>WEB DESIGN 3 · MADE BY MADISON BEARD · NOT AFFILIATED WITH MAMAN</span>
+      <span>MERCI BEAUCOUP ♡</span>
     </div>
+
   </footer>
 
-  <script src="script.js"></script>
-
 </body>
+
 </html>
